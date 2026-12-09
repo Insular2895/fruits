@@ -13,6 +13,7 @@ Index propre du projet Fruits. Les notes ont été séparées par domaine pour �
 - [Branche d'investissement solaire - draft différé](01_Strategie/06_Branche_Investissement_Solaire.md)
 
 - [Branche immobilier médical et dentaire - draft différé](01_Strategie/07_Branche_Immobilier_Medical_Dentaire.md)
+- [Écosystème Fruits — participations, Buy & Build, services et leviers (draft différé)](01_Strategie/08_Strategie_Ecosysteme_Participations_Buy_Build.md)
 
 ## Investisseurs
 - [Capital stack / financeurs](02_Investisseurs/00_Capital_Stack.md)
