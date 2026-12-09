@@ -73,3 +73,7 @@ Principe :
 - Fruits garde la gestion et l'upside ;
 - les investisseurs ont une sortie prévue ;
 - le capital long terme finance des actifs long terme.
+
+## Option d'expansion long terme — écosystème et Buy & Build
+
+La prise de participations minoritaires chez des partenaires, les acquisitions de prestataires ou fournisseurs, le développement commercial et le levier d'acquisition sont documentés dans la [note écosystème Fruits](../01_Strategie/08_Strategie_Ecosysteme_Participations_Buy_Build.md) avec statut **draft_to_validate / later_stage**. Cette option ne modifie pas les phases de déploiement ci-dessus : partenariat BTP avant rachat, historique immobilier et réserves d'abord. Les filiales doivent rechercher une clientèle externe et les opérations liées être réelles, concurrentielles et juridiquement validées.
