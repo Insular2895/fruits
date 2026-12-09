@@ -31,6 +31,7 @@ Les sources historiques servent de mémoire et de matière première. Elles ne r
 - [Finance playbooks - extraction Fruits](06_Ressources/10_Finance_Playbooks_Extraction_Fruits.md)
 
 - [Branche immobilier médical et dentaire — thèse, charges, hypothèses et validations](01_Strategie/07_Branche_Immobilier_Medical_Dentaire.md)
+- [Stratégie écosystème : participations, rachats de PME, services et levier — draft différé](01_Strategie/08_Strategie_Ecosysteme_Participations_Buy_Build.md)
 
 ## Structure du projet
 
@@ -51,6 +52,7 @@ Les sources historiques servent de mémoire et de matière première. Elles ne r
 
 ### Strategie
 
+- **Option long terme (draft)** : holding d'écosystème, participations minoritaires, achats de PME, ventes B2B externes et Buy & Build. Cette piste est subordonnée au track record immobilier ; voir la [note dédiée](01_Strategie/08_Strategie_Ecosysteme_Participations_Buy_Build.md).
 - Lombard prudent : LTV cible 20-25%, maximum interne 30%, reserve cash 30-50% du lombard.
 - ETF / T-Bills / monetaire : reserve et allocation encadrees, sans confondre tresorerie de securite et moteur de rendement.
 - FX / currency : financement en devise seulement si le risque est compris, couvert et coherent avec les flux.
