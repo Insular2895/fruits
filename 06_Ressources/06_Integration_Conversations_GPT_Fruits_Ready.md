@@ -365,6 +365,8 @@ Toute idée UK / Estonie / cross-border reste `to_review` et ne doit pas remplac
 
 ## 10. Cabinets dentaires / santé
 
+Mise à jour du 09/12/2026 : [fiche stratégique dédiée](../01_Strategie/07_Branche_Immobilier_Medical_Dentaire.md) avec les sources historiques restaurées, la matrice des charges et les points à valider. Le statut later_stage reste inchangé.
+
 ### Intérêt stratégique
 
 Les cabinets dentaires peuvent être des actifs défensifs :
@@ -486,7 +488,7 @@ Ne pas commencer par un condo complexe. Utiliser ces idées comme bibliothèque 
 
 - `FX Funding Framework`
 - `VEFA / TMA / Livraison Checklist`
-- `Dental Infrastructure Thesis`
+- [Dental Infrastructure Thesis — consolidée le 09/12/2026](../01_Strategie/07_Branche_Immobilier_Medical_Dentaire.md) (reste à valider)
 - `Mixed-Use Smart Condo Design Principles`
 - `BIM / LCA Minimal Workflow`
 

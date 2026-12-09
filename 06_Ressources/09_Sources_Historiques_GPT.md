@@ -25,7 +25,7 @@ Les conversations sont conservees comme provenance synthetique, pas comme decisi
 | 05 | Dette immobiliere et maturity wall | `historical_to_review` | Radar opportunites par refinancement |
 | 06 | Holding, SCI, SARL, OBO | `historical_to_review` | Cadre juridique a ne pas melanger |
 | 07 | BIM, data, green building tech | `historical_to_review` | Workflow data / chantier |
-| 08 | Cabinets dentaires | `historical_to_review` | Verticale sante infra later stage |
+| 08 | Cabinets dentaires | `historical_to_review` | [Verticale santé infra later stage — consolidation](../01_Strategie/07_Branche_Immobilier_Medical_Dentaire.md) |
 | 09 | LMNP, colocation, track record | `historical_to_review` | Premier bien / patrimoine personnel |
 | 10 | Condos autonomes, mixed-use | `historical_to_review` | Produit long terme |
 | 11 | Fruits Group, BTP integre, UK | `historical_to_review` | Vision groupe, M&A, UK, a revoir |

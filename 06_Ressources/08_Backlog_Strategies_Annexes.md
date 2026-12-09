@@ -109,6 +109,8 @@ Fruits peut travailler sur :
 
 Fruits ne doit pas se presenter comme operateur medical.
 
+Consolidation du 09/12/2026 : [Branche immobilier médical et dentaire](../01_Strategie/07_Branche_Immobilier_Medical_Dentaire.md). Matériel durable fourni par Fruits, consommables à la charge du praticien ; le reste demeure à arbitrer. Statut later_stage inchangé.
+
 ### BTP / green building tech
 
 Approche materiaux possible :

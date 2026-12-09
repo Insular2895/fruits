@@ -30,6 +30,8 @@ Les sources historiques servent de mémoire et de matière première. Elles ne r
 - [Remuneration Fruits / waterfall](04_Operationnel/11_Remuneration_Fruits_Waterfall.md)
 - [Finance playbooks - extraction Fruits](06_Ressources/10_Finance_Playbooks_Extraction_Fruits.md)
 
+- [Branche immobilier médical et dentaire — thèse, charges, hypothèses et validations](01_Strategie/07_Branche_Immobilier_Medical_Dentaire.md)
+
 ## Structure du projet
 
 ```text

@@ -12,6 +12,8 @@ Index propre du projet Fruits. Les notes ont été séparées par domaine pour �
 - [Stratégies empilables ou non](01_Strategie/05_Strategies_Empilables.md)
 - [Branche d'investissement solaire - draft différé](01_Strategie/06_Branche_Investissement_Solaire.md)
 
+- [Branche immobilier médical et dentaire - draft différé](01_Strategie/07_Branche_Immobilier_Medical_Dentaire.md)
+
 ## Investisseurs
 - [Capital stack / financeurs](02_Investisseurs/00_Capital_Stack.md)
 - [Pack Family Offices](02_Investisseurs/01_Pack_Family_Offices.md)
