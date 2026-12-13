@@ -188,6 +188,10 @@ Préparer un **mémo d'investissement comparatif sur une première PME candidate
 5. montage et pacte, gouvernance, droits de sortie ;
 6. décision go/no-go.
 
+## 13. Création de valeur après acquisition — playbook opérationnel
+
+Le [playbook d'optimisation des PME](../04_Operationnel/14_Playbook_Optimisation_PME/00_Index.md) documente 14 leviers : segmentation B2B/B2C, volume, engagement annuel, prix différé, escompte, acomptes, prépaiement, facturation intermédiaire, délais fournisseurs, stocks, cession sans recours, assurance-crédit, scoring et recouvrement. Il complète la diligence et le plan 100 jours ; aucune synergie non prouvée ne finance la dette d'acquisition. Statut différé inchangé, SPV isolées.
+
 ## Liens internes de référence
 
 - [Diagnostic 360](../00_Diagnostic_360.md)

@@ -57,6 +57,8 @@ Index propre du projet Fruits. Les notes ont été séparées par domaine pour �
 - [Refinancement](04_Operationnel/10_Refinancement.md)
 - [Rémunération Fruits / waterfall / promote](04_Operationnel/11_Remuneration_Fruits_Waterfall.md)
 
+- [Playbook optimisation des PME acquises — 14 fiches et plan 100 jours](04_Operationnel/14_Playbook_Optimisation_PME/00_Index.md)
+
 ## Prospection
 - [Géographie de prospection](05_Prospection/01_Geographie_Prospection.md)
 - [Accès aux financeurs](05_Prospection/02_Acces_Financeurs.md)

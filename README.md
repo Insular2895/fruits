@@ -33,6 +33,8 @@ Les sources historiques servent de mémoire et de matière première. Elles ne r
 - [Branche immobilier médical et dentaire — thèse, charges, hypothèses et validations](01_Strategie/07_Branche_Immobilier_Medical_Dentaire.md)
 - [Stratégie écosystème : participations, rachats de PME, services et levier — draft différé](01_Strategie/08_Strategie_Ecosysteme_Participations_Buy_Build.md)
 
+- [Playbook optimisation des PME acquises — 14 fiches prix, trésorerie, créances et risque](04_Operationnel/14_Playbook_Optimisation_PME/00_Index.md)
+
 ## Structure du projet
 
 ```text

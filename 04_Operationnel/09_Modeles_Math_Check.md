@@ -201,3 +201,7 @@ Conclusion :
 - 70/30 en faveur investisseur est crédible au début ;
 - 70/30 en faveur Fruits est agressif ;
 - pour l'obtenir, l'investisseur doit déjà avoir reçu capital + priorité + protection forte, ou être plafonné dans son rendement.
+
+## 9. Modèles PME — marge, créances et BFR
+
+Les [calculs du playbook PME](14_Playbook_Optimisation_PME/04_Modele_Execution.md) complètent les modèles immobiliers : contribution par canal, coût de cession et escompte, DSO/DPO/DIO, BFR, cash-flow après dette et stress tests. Les gains de BFR sont ponctuels, non assimilables à l'EBITDA. Les seuils de financement immobilier ne sont pas transposés automatiquement aux PME.
